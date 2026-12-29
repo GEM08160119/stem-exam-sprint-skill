@@ -61,7 +61,7 @@ STEM subjects differ dramatically—mechanics relies on free-body and moment dia
 ## 4. Installation & Quick Start
 
 ```bash
-git clone https://github.com/<your-username>/stem-exam-sprint-skill.git
+git clone https://github.com/GEM08160119/stem-exam-sprint-skill.git
 ```
 
 Copy `skills/stem-exam-sprint/` into your AI Agent's skills directory:

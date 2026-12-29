@@ -21,8 +21,8 @@
 
 以下均为本工作流在《材料力学》零基础 5 天期末冲刺中的真实 LaTeX PDF 产出截图（双轮 `XeLaTeX` 自动审计 `Overfull=0 / MissingChar=0 / Undefined=0`）：
 
-| 在线测试全解析（三档考频 + 整卡不拆页） | 难点保姆级图解秘籍（TikZ 矢量拆解） | 考前专属冲刺笔记（压轴大题 1:1 模板） |
-| :---: | :---: | :---: |
+|                            在线测试全解析（三档考频 + 整卡不拆页）                            |                              难点保姆级图解秘籍（TikZ 矢量拆解）                              |                           考前专属冲刺笔记（压轴大题 1:1 模板）                            |
+| :-------------------------------------------------------------------------: | :----------------------------------------------------------------------------: | :------------------------------------------------------------------------: |
 | <img src="./assets/demo_online_test_card.png" width="290" alt="在线测试全解析卡片"/> | <img src="./assets/demo_cheatsheet_visual.png" width="290" alt="难点专题保姆级图解秘籍"/> | <img src="./assets/demo_sprint_note.png" width="290" alt="考前专属冲刺笔记与大题模板"/> |
 
 ---
@@ -63,7 +63,7 @@
 ### 方式 A：直接克隆并复制到对应 Agent 全局 Skills 目录
 
 ```bash
-git clone https://github.com/<your-username>/stem-exam-sprint-skill.git
+git clone https://github.com/GEM08160119/stem-exam-sprint-skill.git
 ```
 
 然后把 `skills/stem-exam-sprint/` 文件夹复制到你所用 AI Agent 的 Skills 目录即可自动生效：
